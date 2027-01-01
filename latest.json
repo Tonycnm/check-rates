@@ -1,0 +1,15 @@
+{
+ "published": "2027-01-01T03:35:48Z",
+ "minApp": "1.0.0",
+ "files": {
+  "rates.json": {
+   "sha256": "393d7ec6fe7303577e1b07f4d3b1a9d63736fb7adde4be4752c2bebbc25a81f2"
+  },
+  "tariff.json": {
+   "sha256": "b43e38a1a6129b732258d3819ec9e80b8829262f5a472f546f568f7e86e64533"
+  },
+  "fr.json": {
+   "sha256": "c36992dbd8a272868ac7e26e27a07199836523cb81314074d257570cf5aaf6b7"
+  }
+ }
+}
