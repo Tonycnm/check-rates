@@ -1,12 +1,12 @@
 {
- "published": "2027-01-01T03:35:48Z",
+ "published": "2027-01-01T20:11:56Z",
  "minApp": "1.0.0",
  "files": {
   "rates.json": {
-   "sha256": "393d7ec6fe7303577e1b07f4d3b1a9d63736fb7adde4be4752c2bebbc25a81f2"
+   "sha256": "39e5504e94f04c39646bb13738ec8439e8b79a001bf4b8c80120d2f296289715"
   },
   "tariff.json": {
-   "sha256": "b43e38a1a6129b732258d3819ec9e80b8829262f5a472f546f568f7e86e64533"
+   "sha256": "0c45cb0e7e8e6fa4566d5d4e84dfd8177bc576cee12f8464d868579769b8c421"
   },
   "fr.json": {
    "sha256": "c36992dbd8a272868ac7e26e27a07199836523cb81314074d257570cf5aaf6b7"
